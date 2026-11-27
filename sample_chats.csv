@@ -1,0 +1,9 @@
+chat_id,customer,rep,first_message,first_reply,status,amount_ngn,potential_ngn,notes
+C001,Ada Obi,Chioma,2026-11-23 09:05,2026-11-23 09:09,Closed Sale,85000,0,Sneakers + bag combo
+C002,Ibrahim Musa,Emeka,2026-11-23 10:12,2026-11-23 10:21,Closed Sale,100000,0,Wholesale fabric order
+C003,Ngozi Eze,Tunde,2026-11-23 11:40,2026-11-23 11:52,Closed Sale,55000,0,Hair care bundle
+C004,Femi Alabi,Tunde,2026-11-23 12:30,2026-11-23 14:45,Ignored Lead,0,70000,Asked for price; replied after 2h+
+C005,Sarah Bello,Emeka,2026-11-23 13:10,2026-11-23 16:20,Ignored Lead,0,50000,Asked for delivery to Abuja; no follow-up
+C006,Kelvin Okoro,Chioma,2026-11-23 14:00,2026-11-23 18:15,Ignored Lead,0,90000,Bulk order enquiry left unanswered
+C007,Amina Yusuf,Tunde,2026-11-23 15:05,2026-11-23 16:40,Lost - Slow Reply,0,60000,Bought from a competitor while waiting
+C008,Peter Nwosu,Emeka,2026-11-23 16:20,2026-11-23 17:30,Lost - Slow Reply,0,45000,Said "too late, already ordered elsewhere"
